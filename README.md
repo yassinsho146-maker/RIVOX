@@ -1,4 +1,4 @@
-# RIVOX — Application React
+# RIVOX
 
 Site de démonstration de services à domicile, développé en React et JavaScript avec Vite.
 
