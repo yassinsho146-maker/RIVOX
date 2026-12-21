@@ -1,0 +1,7 @@
+# Géographie et données de démonstration
+
+`moroccan-geography.json` est généré par `node scripts/build-geography.mjs` à partir des [communes](https://communes.pages.dev/data/v1/attributes/communes.json) et des [régions](https://communes.pages.dev/data/v1/attributes/regions.json) de Communes du Maroc. La source reprend les noms et codes administratifs du RGPH 2024 du Haut-Commissariat au Plan. Les données géographiques dérivées sont attribuées conformément à la licence ODbL indiquée par la [page de téléchargement](https://communes.pages.dev/fr/docs/downloads/).
+
+Extraction du 16 décembre 2026 : 12 régions, 1 503 communes sources et 164 centres urbains sources. Après regroupement des noms identiques dans une même région, le fichier offre 1 546 choix de localités associés à une région, dont 394 noms uniques de villes ou centres urbains. Les autres choix sont des communes rurales : le nombre de localités ne doit pas être présenté comme un nombre de villes.
+
+Les 28 professionnels, leurs zones d’intervention, quartiers, tarifs, créneaux et avis sont **fictifs**. Les profils de démonstration couvrent au moins une ville dans chaque région, mais ne constituent pas une couverture réelle de toutes les localités. Une recherche sans profil affiche un état vide. Les suggestions de quartiers proviennent uniquement des quartiers associés aux profils fictifs disponibles dans la ville choisie ; le champ reste libre pour les autres quartiers.

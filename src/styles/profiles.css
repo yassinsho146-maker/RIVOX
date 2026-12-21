@@ -1,0 +1,72 @@
+.professional-avatar {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  color: #084e3e;
+  background: #dceee5;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -.035em;
+  line-height: 1;
+}
+.professional-avatar[data-tone="1"] { color: #775013; background: #f6ead3; }
+.professional-avatar[data-tone="2"] { color: #36576d; background: #dfeaf2; }
+.professional-avatar[data-tone="3"] { color: #694966; background: #eee1ec; }
+.pro-card__photo { height: 172px; }
+.pro-card__photo > img { object-position: center; }
+.pro-card__photo .service-cover-label { gap: 6px; max-width: calc(100% - 28px); background: #fff; }
+.service-cover-label .icon { width: 14px; height: 14px; }
+.professional-avatar--cover { position: absolute; z-index: 1; width: 64px; height: 64px; font-size: 22px; border: 4px solid #fff; box-shadow: 0 3px 8px rgb(0 61 50 / 8%); }
+.pro-card__photo .professional-avatar--cover { bottom: -26px; left: 20px; }
+.pro-card__body { padding: 40px 20px 20px; }
+.pro-card h3, .result-card h2 { font-weight: 700; }
+.pro-card__trade { margin-bottom: 12px; }
+.pro-card__details { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 0 0 16px; font-size: 11px; }
+.pro-card__location { display: inline-flex; align-items: center; gap: 4px; color: #52615a; }
+.pro-card__location .icon { width: 14px; height: 14px; }
+.pro-card__availability { display: inline-flex; align-items: center; gap: 6px; color: #52615a; }
+.pro-card__availability::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #7a857d; }
+.pro-card__availability.is-available { color: #087a55; }
+.pro-card__availability.is-available::before { background: #087a55; }
+.result-card__image { position: relative; }
+.result-card__image > img { opacity: .45; }
+.result-card__image .professional-avatar--cover { top: 50%; left: 50%; transform: translate(-50%, -50%); width: 74px; height: 74px; font-size: 25px; }
+.profile-identity { display: flex; align-items: center; gap: 20px; min-width: 0; }
+.profile-identity > div { min-width: 0; }
+.professional-avatar--large { width: 84px; height: 84px; font-size: 29px; border: 4px solid #fff; box-shadow: 0 0 0 1px var(--rx-color-line); }
+.profile-title-row h1 { font-weight: 600; }
+.home-hero__copy h1 { font-weight: 600; letter-spacing: -.06em; }
+.home-hero__accent { color: var(--rx-color-emerald); }
+.quick-services { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
+.quick-services > span { color: #52615a; font-size: 11px; }
+.quick-services .chip { min-height: 40px; padding-inline: 12px; font-size: 11px; background: transparent; }
+.quick-services .chip:hover, .quick-services .chip[aria-pressed="true"] { background: var(--rx-color-mint); }
+.hero-benefits { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 18px 0 0; padding: 0; list-style: none; }
+.hero-benefits li { display: inline-flex; align-items: center; gap: 5px; color: #52615a; font-size: 11px; }
+.hero-benefits .icon { width: 15px; height: 15px; color: var(--rx-color-emerald); }
+.benefit-band__copy .eyebrow { color: #b9e997; }
+
+@media (max-width: 760px) {
+  .pro-card { grid-template-columns: 100px minmax(0, 1fr); }
+  .pro-card__photo { height: 100%; min-height: 180px; }
+  .pro-card__photo > img { opacity: .4; }
+  .pro-card__photo .service-cover-label { display: none; }
+  .pro-card__photo .professional-avatar--cover { top: 50%; left: 50%; bottom: auto; transform: translate(-50%, -50%); }
+  .pro-card__body { padding: 16px; }
+  .pro-card__details { gap: 6px; margin-bottom: 12px; }
+  .pro-card__availability { font-size: 10px; }
+  .profile-identity { gap: 14px; align-items: flex-start; }
+  .professional-avatar--large { width: 60px; height: 60px; font-size: 21px; }
+  .profile-identity h1 { font-size: clamp(23px, 6vw, 29px); }
+  .quick-services .chip { min-height: 44px; }
+}
+
+@media (max-width: 420px) {
+  .pro-card { grid-template-columns: 80px minmax(0, 1fr); }
+  .pro-card__body { padding: 13px; }
+  .pro-card__photo .professional-avatar--cover { width: 56px; height: 56px; font-size: 19px; }
+  .pro-card__details { flex-direction: column; align-items: flex-start; }
+  .hero-benefits { gap: 7px 12px; }
+  .profile-identity { gap: 10px; }
+  .professional-avatar--large { width: 48px; height: 48px; font-size: 17px; }
+}
