@@ -1,0 +1,1 @@
+import{E as e,T as t,r as n}from"./index-B2MiITsZ.js";var r=e(t(),1);function i(){let e=(0,r.useContext)(n);if(!e)throw Error(`useReservations doit être utilisé dans ReservationsProvider.`);return e}export{i as t};
