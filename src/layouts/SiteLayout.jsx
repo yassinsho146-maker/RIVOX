@@ -14,10 +14,10 @@ export function SiteHeader() {
 
   return <header className="site-header">
     <div className="container site-nav">
-      <Link to="/" aria-label="RIVOX, accueil" onClick={closeMenu}><img className="brand-mark" src="/images/logo-rivox.svg" alt="RIVOX" /></Link>
+      <Link to="/" aria-label="RIVOX, accueil" onClick={closeMenu}><img className="brand-mark" src={`${import.meta.env.BASE_URL}images/logo-rivox.svg`} alt="RIVOX" /></Link>
       <nav className="site-links" aria-label="Navigation principale">
         {navItems.map((item) => item.to === "/#comment"
-          ? <a key={item.to} href="/#comment">{item.label}</a>
+          ? <a key={item.to} href={`${import.meta.env.BASE_URL}#comment`}>{item.label}</a>
           : <NavLink key={item.to} to={item.to} end={item.end}>{item.label}</NavLink>)}
       </nav>
       <div className="site-actions">
@@ -42,10 +42,10 @@ export function SiteFooter() {
   return <footer className="site-footer">
     <div className="container">
       <div className="footer-main">
-        <div className="footer-brand-block"><Link to="/" aria-label="RIVOX, accueil"><img className="footer-brand" src="/images/logo-rivox-footer.svg" alt="RIVOX" /></Link><p className="footer-intro">Le bon professionnel, au bon prix. Comparez des offres et gardez le choix.</p></div>
+        <div className="footer-brand-block"><Link to="/" aria-label="RIVOX, accueil"><img className="footer-brand" src={`${import.meta.env.BASE_URL}images/logo-rivox-footer.svg`} alt="RIVOX" /></Link><p className="footer-intro">Le bon professionnel, au bon prix. Comparez des offres et gardez le choix.</p></div>
         <div className="footer-column"><h3>Découvrir</h3><Link to="/services">Tous les services</Link><Link to="/services?service=Plomberie">Plomberie</Link></div>
         <div className="footer-column"><h3>Votre espace</h3><Link to="/mes-reservations">Mes réservations</Link><Link to="/services">Trouver un professionnel</Link></div>
-        <div className="footer-column"><h3>RIVOX</h3><Link to="/">Accueil</Link><a href="/#comment">Comment ça marche</a></div>
+        <div className="footer-column"><h3>RIVOX</h3><Link to="/">Accueil</Link><a href={`${import.meta.env.BASE_URL}#comment`}>Comment ça marche</a></div>
       </div>
       <div className="footer-bottom"><span>© 2026 RIVOX · Projet de démonstration</span><span>Les profils, avis, disponibilités et réservations sont fictifs.</span></div>
     </div>

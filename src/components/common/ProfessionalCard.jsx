@@ -11,7 +11,7 @@ export function ProfessionalCard({ professional, compact = false }) {
   const serviceIcon = categories.find((category) => category.name === professional.category)?.icon;
   return <motion.article className={cardClass} whileHover={shouldReduceMotion ? undefined : { y: compact ? -4 : -2 }} transition={{ duration: 0.22, ease: "easeOut" }}>
     <div className={imageClass}>
-      <img loading="lazy" decoding="async" src={`/images/${professional.image}`} alt={`Illustration du service : ${professional.category.toLowerCase()}`} />
+      <img loading="lazy" decoding="async" src={`${import.meta.env.BASE_URL}images/${professional.image}`} alt={`Illustration du service : ${professional.category.toLowerCase()}`} />
       {compact && <span className="pill service-cover-label"><IconSlot name={serviceIcon} size={14} />{professional.category}</span>}
       <ProfessionalAvatar name={professional.name} className="professional-avatar--cover" />
     </div>

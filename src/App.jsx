@@ -23,7 +23,7 @@ function NotFound() {
 }
 
 export default function App() {
-  return <BrowserRouter><ReservationsProvider><PageFrame><PageErrorBoundary><Suspense fallback={<div className="container page-intro" role="status" aria-live="polite">Chargement de la page RIVOX…</div>}><Routes>
+  return <BrowserRouter basename={import.meta.env.BASE_URL}><ReservationsProvider><PageFrame><PageErrorBoundary><Suspense fallback={<div className="container page-intro" role="status" aria-live="polite">Chargement de la page RIVOX…</div>}><Routes>
     <Route path="/" element={<Home />} />
     <Route path="/services" element={<Services />} />
     <Route path="/professionnels/:id" element={<ProfessionalDetails />} />

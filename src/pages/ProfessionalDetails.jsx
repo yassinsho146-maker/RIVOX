@@ -20,9 +20,9 @@ export default function ProfessionalDetails() {
   return <div className="container">
     <div className="page-intro" style={{ paddingBottom: 18 }}><div className="breadcrumbs"><Link to="/">Accueil</Link><span>›</span><Link to={`/services?${new URLSearchParams({ service: category, ville: professional.city })}`}>Professionnels</Link><span>›</span><span>{professional.name}</span></div></div>
     <div className="profile-gallery" aria-label={`Galerie illustrative du profil de ${professional.name}`}>
-      <div className="profile-gallery__image profile-gallery__main"><img src={`/images/${professional.image}`} alt={`Image illustrative d’une intervention de ${professional.trade.toLowerCase()}`} /></div>
-      <div className="profile-gallery__image"><img loading="lazy" decoding="async" src={`/images/${detailImage}`} alt={`Illustration de prestation : ${category.toLowerCase()}`} /></div>
-      <div className="profile-gallery__image"><img loading="lazy" decoding="async" src="/images/interieur-salon.jpg" alt="Exemple de logement concerné par les prestations" /></div>
+      <div className="profile-gallery__image profile-gallery__main"><img src={`${import.meta.env.BASE_URL}images/${professional.image}`} alt={`Image illustrative d’une intervention de ${professional.trade.toLowerCase()}`} /></div>
+      <div className="profile-gallery__image"><img loading="lazy" decoding="async" src={`${import.meta.env.BASE_URL}images/${detailImage}`} alt={`Illustration de prestation : ${category.toLowerCase()}`} /></div>
+      <div className="profile-gallery__image"><img loading="lazy" decoding="async" src={`${import.meta.env.BASE_URL}images/interieur-salon.jpg`} alt="Exemple de logement concerné par les prestations" /></div>
     </div>
     <div className="profile-title-row">
       <div className="profile-identity"><ProfessionalAvatar name={professional.name} className="professional-avatar--large" /><div><span className="eyebrow"><span className="eyebrow-dot" /> Profil de démonstration</span><h1>{professional.name}</h1><p>{professional.trade} · {professional.neighborhood}, {professional.city}</p><div className="profile-quickfacts"><span><IconSlot name="Star" size={16} />{professional.rating.toFixed(1).replace(".", ",")} · {professional.reviews} avis fictifs</span><span><IconSlot name="CheckCircle2" size={16} />{professional.experience} ans d’expérience</span><span><IconSlot name="MapPin" size={16} />{professional.city}</span></div></div></div>
